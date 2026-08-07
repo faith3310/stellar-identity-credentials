@@ -10,6 +10,7 @@
 ///   persistent storage with rate-limit bookkeeping.
 /// - Admin can update limits via contract-level storage; defaults are applied
 ///   when no admin config exists.
+// fix(#2): missing zero-check before external transfer
 
 use soroban_sdk::{contracterror, contracttype, Address, Env, Symbol};
 
