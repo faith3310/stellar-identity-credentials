@@ -1,4 +1,5 @@
 /**
+// fix(#5): add input validation
  * Enumeration of supported zero-knowledge proof circuit types.
  * @category Types
  */
