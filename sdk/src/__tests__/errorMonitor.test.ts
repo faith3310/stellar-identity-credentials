@@ -1,4 +1,5 @@
 /**
+// fix(#8): add export functionality for transaction history
  * Tests for the error monitoring and reporting hooks (issue #110).
  */
 
